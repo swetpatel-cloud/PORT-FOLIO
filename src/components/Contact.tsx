@@ -10,7 +10,7 @@ const Contact = () => {
           <div className="contact-box">
             <h4>Email</h4>
             <p>
-              <a href="mailto:swet.patel4321@gmail.com" data-cursor="disable">
+              <a href="mailto:swet.patel1222@gmail.com" data-cursor="disable">
                 swet.patel1222@gmail.com
               </a>
             </p>
@@ -24,8 +24,18 @@ const Contact = () => {
           <div className="contact-box">
             <h4>Social</h4>
             <a
-              href="https://www.linkedin.com/in/swet-patel-32043425b"
+              href="https://github.com/swetpatel-cloud"
               target="_blank"
+              rel="noopener noreferrer"
+              data-cursor="disable"
+              className="contact-social"
+            >
+              Github <MdArrowOutward />
+            </a>
+            <a
+              href="https://www.linkedin.com/in/swet-patel1222"
+              target="_blank"
+              rel="noopener noreferrer"
               data-cursor="disable"
               className="contact-social"
             >

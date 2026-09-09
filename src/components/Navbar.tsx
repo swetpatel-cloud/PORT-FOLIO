@@ -46,11 +46,11 @@ const Navbar = () => {
           SP
         </a>
         <a
-          href="mailto:swet.patel4321@gmail.com"
+          href="mailto:swet.patel1222@gmail.com"
           className="navbar-connect"
           data-cursor="disable"
         >
-          swet.patel4321@gmail.com
+          swet.patel1222@gmail.com
         </a>
         <ul>
           <li>
